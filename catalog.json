@@ -276,6 +276,49 @@
       "category": "Winter Holidays",
       "layoutID": "winter-solo",
       "sha256": "7f26372653465b548b88ad57c6dd2719ff9b7ef0636aa0050b262a7ccc8feb58"
+    },
+    {
+      "name": "Christmas Eve Village",
+      "category": "Christmas",
+      "layoutID": "portable-v1",
+      "sha256": "7b417362204515dfa311d5162628af3ed730d1025a4ccef03f89aeb42b8edd39",
+      "geometry": {
+        "width": 1200,
+        "height": 1800,
+        "windows": [
+          [
+            [
+              74,
+              254
+            ],
+            [
+              1052,
+              560
+            ]
+          ],
+          [
+            [
+              74,
+              862
+            ],
+            [
+              502,
+              552
+            ]
+          ],
+          [
+            [
+              624,
+              862
+            ],
+            [
+              502,
+              552
+            ]
+          ]
+        ],
+        "duplicateStrip": false
+      }
     }
   ]
 }

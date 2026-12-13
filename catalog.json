@@ -42,6 +42,240 @@
       "category": "Christmas",
       "layoutID": "framed-note",
       "sha256": "b5d8bd43f43a921fa5ca0219e5d0e74bfb8389ab20701478b4551bdc4c8b93c2"
+    },
+    {
+      "name": "Santa and Friends",
+      "category": "Christmas",
+      "layoutID": "festive-trio",
+      "sha256": "caff7c2d04332fccb815ccaede60166df98e03f7c8ff0fda1bd4ef4580761dcc"
+    },
+    {
+      "name": "Santa and Gingerbread",
+      "category": "Christmas",
+      "layoutID": "festive-trio",
+      "sha256": "e726606e20a7417bc2d409930b13e72d628d72e8e65599aec66483c11e7d3bd6"
+    },
+    {
+      "name": "Candy Cane Cottage",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "a4779d51d300ed2bd528cf12d8de1dd15093ca531e8e4ef7e30b8aa0c6a389fb"
+    },
+    {
+      "name": "Christmas Cat Express",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "199f1558617ea92cbba97c50a2cba306162b735c0341b97128da4dfce0b55aca"
+    },
+    {
+      "name": "Crimson Bow",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "f55d0d538b23dda0b81b157f4f2e0f7e5f3e738ea8743b586918a3b82cb10e1a"
+    },
+    {
+      "name": "Eorzean Winter",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "46ec402d105cd012196097fa99943cfac67562dbc0099a3fa35aa5fbbcf8d473"
+    },
+    {
+      "name": "Hylian Holiday",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "a2dbc56bd2f1b18ea3edcd6376251aca7356368a55c536021c1e6c91136c07b3"
+    },
+    {
+      "name": "Christmas Like 1999 Arcade",
+      "category": "Christmas",
+      "layoutID": "gallery-wide",
+      "sha256": "053b467ac0e9608d757a083dbadb19c4252716cc45d79a4da49dbd3635b3fffc"
+    },
+    {
+      "name": "Christmas Like 1999 Arches",
+      "category": "Christmas",
+      "layoutID": "gallery-wide",
+      "sha256": "8aa50273f65d96d73a7041c55a514795f3619e3ae85c9d308ac3c0f72dda1ef2"
+    },
+    {
+      "name": "Kittens and Holly",
+      "category": "Christmas",
+      "layoutID": "gallery-wide",
+      "sha256": "44dcd6b1a72a69bbe2903dbbd2bde0bec711fc31b5e42b96a214b63bba20e144"
+    },
+    {
+      "name": "Merry and Bright",
+      "category": "Christmas",
+      "layoutID": "short-pairs",
+      "sha256": "057db10e1af9153b8d3ac2297ea7f15a11301ca6afbe076d4f59655c61ede05b"
+    },
+    {
+      "name": "Secret Santa 2026",
+      "category": "Christmas",
+      "layoutID": "title-four",
+      "sha256": "0659ef2789189df51ea707e0f238e527cc15c4ddcea94ada5c36063a6056c54b"
+    },
+    {
+      "name": "Moonlit Cats",
+      "category": "Gothic",
+      "layoutID": "cameos",
+      "sha256": "cadeb61f848a1451d2c2cf6ab786357c2c0dfef3d195de8fea7772eb8f60efe5"
+    },
+    {
+      "name": "Woodland Equinox",
+      "category": "Gothic",
+      "layoutID": "festive-trio",
+      "sha256": "465ade6be3d18a39f974cc85ae3492ce82420aa1662a372f4bc5bf20fb6a3758"
+    },
+    {
+      "name": "Crescent Rose",
+      "category": "Gothic",
+      "layoutID": "framed-four",
+      "sha256": "ba65e461b4b3637c21f5bf4e07eb9b8082ebf70ac2d559a1c09ebba49f0d5d7b"
+    },
+    {
+      "name": "Midnight Roses",
+      "category": "Gothic",
+      "layoutID": "framed-four",
+      "sha256": "e8ca6cac8c083e5d62a37f6be8e9416d090811c54264dc556d482dfcebadfe98"
+    },
+    {
+      "name": "Roses at Midnight",
+      "category": "Gothic",
+      "layoutID": "framed-four",
+      "sha256": "2fee070b6c61d38574932e4b0568c5bab40e20c4a3610234251ec6a76635dec8"
+    },
+    {
+      "name": "Kitten Keepsakes",
+      "category": "Gothic",
+      "layoutID": "gallery-strip",
+      "sha256": "7122eb034fb031a3b62963608f4d8af589431bc4e9aaa9c63979f0ecdaa287c7"
+    },
+    {
+      "name": "Kitten Scrapbook",
+      "category": "Gothic",
+      "layoutID": "gallery-wide",
+      "sha256": "a019e8335043feb5e177b07fa32ca3567b47d9bf129bd37eabe43ccefd2b1b6e"
+    },
+    {
+      "name": "Cerberus and Roses",
+      "category": "Gothic",
+      "layoutID": "offset-four",
+      "sha256": "87bfb86327663469a30a63056e6d1e0345ba542f39e527d78579483b4301142d"
+    },
+    {
+      "name": "Witching Conclave 2026",
+      "category": "Gothic",
+      "layoutID": "title-four",
+      "sha256": "62c73dff653be1749c96f4f12ad0760f76284d4553a7f8667dbf953ce2b4c36f"
+    },
+    {
+      "name": "Velvet Skull",
+      "category": "Gothic",
+      "layoutID": "velvet-strip",
+      "sha256": "ee217b4e6eca4682bc3ba3aeb3e8ef0082e3c43416ad9b6eaa7c3581ed25d132"
+    },
+    {
+      "name": "Electric Checkerboard",
+      "category": "Music Festivals",
+      "layoutID": "framed-four",
+      "sha256": "ec53fffb788fa90aed45e9ef9f0938ce05e0a1346cd9408459da63e4da37ab98"
+    },
+    {
+      "name": "Neon Skate Park",
+      "category": "Music Festivals",
+      "layoutID": "framed-four",
+      "sha256": "1a3043127756d2500fa373c26994ee2950cc359f7c939df906cb937b98e1d801"
+    },
+    {
+      "name": "Warped Tour Jungle 2026",
+      "category": "Music Festivals",
+      "layoutID": "framed-four",
+      "sha256": "6627122f3bfb3191446672839c10e88da2e312152a17b189a01aaae77c7a5a53"
+    },
+    {
+      "name": "Warped Tour Neon 2026",
+      "category": "Music Festivals",
+      "layoutID": "framed-four",
+      "sha256": "0f530779a662b58e64a3848dfff887d9cde7f20e480ff5a37da8c0d6ac5a25a1"
+    },
+    {
+      "name": "Warped Tour Grunge 2026",
+      "category": "Music Festivals",
+      "layoutID": "poster-strip",
+      "sha256": "a5a7c0262a663cf0f9f5bd2f5628c6602dd146f84bc15bd264832af1a3a97583"
+    },
+    {
+      "name": "Warped Tour Jungle Strip",
+      "category": "Music Festivals",
+      "layoutID": "poster-strip",
+      "sha256": "d8839516a1d481bfc3f2399acfd151c672ab707ea5a8703ac2974459fd03e348"
+    },
+    {
+      "name": "Warped Tour Pop Art Strip",
+      "category": "Music Festivals",
+      "layoutID": "poster-strip",
+      "sha256": "a609a22fddc53434c9577bf51f6b829841c8ad4704badf0668d1ab6eeaffcef9"
+    },
+    {
+      "name": "Spacewalk",
+      "category": "Space",
+      "layoutID": "porthole",
+      "sha256": "0c7b26401e47366a40964757722b92329f4aed863a5024ad5acd47db021ed19d"
+    },
+    {
+      "name": "Lavender Ornaments",
+      "category": "Winter Holidays",
+      "layoutID": "framed-four",
+      "sha256": "e966593ba2e34b0014c5d74103009f65011b6996d883e078a69eee2a7657d9ef"
+    },
+    {
+      "name": "Lavender Ornaments Strip",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-strip",
+      "sha256": "fbef8c4a53e1ea8e2478b5abb7a975db2c7b655b31ba5a10f7d3287e7127d8ff"
+    },
+    {
+      "name": "Moonlit Pines Strip",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-strip",
+      "sha256": "588e7287ea8eb9050af430f296378a8b095a56d87574aef2800b6d2ef356e8e3"
+    },
+    {
+      "name": "Bethlehem by Starlight",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-wide",
+      "sha256": "5b0cf3279aba4813f189641accbe6c77a5b91a4f6933e5003eb9e5771396e4b4"
+    },
+    {
+      "name": "Bethlehem in Gold",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-wide",
+      "sha256": "94d4c1562cc16600e3718e716e21c06ce251abf97f93f7206b7cd5a98dc19ed4"
+    },
+    {
+      "name": "Festival of Lights",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-wide",
+      "sha256": "9d8e1d00a083284a848eb2d639756c5a9afadf20040e1649936e4b9d8464a0e7"
+    },
+    {
+      "name": "Star of Bethlehem",
+      "category": "Winter Holidays",
+      "layoutID": "gallery-wide",
+      "sha256": "5399b274f399e71fa7124c92384021eb5ce455a3efa1a37b349185a5955e3355"
+    },
+    {
+      "name": "Moonlit Pines",
+      "category": "Winter Holidays",
+      "layoutID": "title-four",
+      "sha256": "bd15385c22b2ba54e1604abb8f7a6ad96c8062029049a85bc51ca764deeadb5c"
+    },
+    {
+      "name": "Moonlit Pines Portrait",
+      "category": "Winter Holidays",
+      "layoutID": "winter-solo",
+      "sha256": "7f26372653465b548b88ad57c6dd2719ff9b7ef0636aa0050b262a7ccc8feb58"
     }
   ]
 }

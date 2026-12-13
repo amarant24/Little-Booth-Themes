@@ -1,1 +1,23 @@
-{"version":1,"themes":[]}
+{
+  "version": 1,
+  "themes": [
+    {
+      "name": "Evergreen Noel",
+      "category": "Christmas",
+      "layoutID": "strip3",
+      "sha256": "e8b65a619cc2de6c936e81b0a91a34103dee232a4416e390e288dee8e7af4527"
+    },
+    {
+      "name": "Midnight Snow",
+      "category": "Christmas",
+      "layoutID": "strip3",
+      "sha256": "0585ee268fb8967101b9976eb07408def2328717182efb04e264067d5449292e"
+    },
+    {
+      "name": "Peppermint Wishes",
+      "category": "Christmas",
+      "layoutID": "strip3",
+      "sha256": "a098d79cecdc1c61c50818712363c3f0cc73f448a5de06567d96924d50cc2973"
+    }
+  ]
+}

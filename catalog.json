@@ -18,6 +18,30 @@
       "category": "Christmas",
       "layoutID": "strip3",
       "sha256": "a098d79cecdc1c61c50818712363c3f0cc73f448a5de06567d96924d50cc2973"
+    },
+    {
+      "name": "Alpine Twilight",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "a622eda4db04422b0fcc2edd98dbb4a7484fed64d2cd2a9edf8f022666de76d8"
+    },
+    {
+      "name": "Gingerbread Lane",
+      "category": "Christmas",
+      "layoutID": "framed-four",
+      "sha256": "a4b0e2072bc9b6eb28d879d6a0e4983b523b9593a03f22a8818d799f2b4d3a7a"
+    },
+    {
+      "name": "Cranberry Velvet",
+      "category": "Christmas",
+      "layoutID": "framed-note",
+      "sha256": "48a024b7a4e7e4461343fc5c932faab8a96cfb8fb249e7e112875d7e5330a19d"
+    },
+    {
+      "name": "Silver Fir",
+      "category": "Christmas",
+      "layoutID": "framed-note",
+      "sha256": "b5d8bd43f43a921fa5ca0219e5d0e74bfb8389ab20701478b4551bdc4c8b93c2"
     }
   ]
 }

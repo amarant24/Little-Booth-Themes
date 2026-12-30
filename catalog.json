@@ -1229,6 +1229,81 @@
         ],
         "duplicateStrip": false
       }
+    },
+    {
+      "name": "Moonlit-Conservatory-2x6",
+      "category": "Weddings",
+      "layoutID": "portable-v1",
+      "sha256": "0055e19636a5d547adf94351a9d4e336ccb83f55619217caf311a94392cc9683",
+      "geometry": {
+        "contours": [
+          [
+            [
+              29,
+              29
+            ],
+            [
+              542,
+              555
+            ]
+          ],
+          [
+            [
+              29,
+              623
+            ],
+            [
+              542,
+              555
+            ]
+          ],
+          [
+            [
+              29,
+              1216
+            ],
+            [
+              542,
+              555
+            ]
+          ]
+        ],
+        "windows": [
+          [
+            [
+              137,
+              101
+            ],
+            [
+              398,
+              342
+            ]
+          ],
+          [
+            [
+              57,
+              724
+            ],
+            [
+              434,
+              404
+            ]
+          ],
+          [
+            [
+              132,
+              1235
+            ],
+            [
+              423,
+              446
+            ]
+          ]
+        ],
+        "width": 600,
+        "height": 1800,
+        "duplicateStrip": true
+      }
     }
   ]
 }
